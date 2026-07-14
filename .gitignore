@@ -1,0 +1,19 @@
+# Secrets — never commit these
+.env
+
+# Local runtime files
+bot.log
+bot_stats.db
+bot_stats.db-journal
+bot_stats.db-wal
+bot_stats.db-shm
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
